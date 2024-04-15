@@ -1,3 +1,9 @@
 Welcome to the projects wiki!
 
 Here I'll be adding designs and notes of DIY Synth and Audio personal projects and modifications.
+
+All information is provided for reference only. No support is offered so it's assumed you have sufficient knowledge to build and understand the workings of electronic projects.
+
+If Gerbers are provided, they will be for things I've already built and tested. Any issues will be in the notes for the project. It's assumed you know how to get PCB's fabricated and any errors made in the process are your own.
+
+Projects may not be used for commercial gain.
