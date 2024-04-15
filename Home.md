@@ -6,4 +6,6 @@ All information is provided for reference only. No support is offered so it's as
 
 If Gerbers are provided, they will be for things I've already built and tested. Any issues will be in the notes for the project. It's assumed you know how to get PCB's fabricated and any errors made in the process are your own.
 
+I use [JLCPCB](https://jlcpcb.com/) for all my PCB fabrication.
+
 Projects may not be used for commercial gain.
