@@ -5,7 +5,7 @@ I built a few, one for my friend and two for myself - one of which got modified 
 
 ## Operation
 
-Overview
+### Overview
 
 The purpose of this document is to give you an idea what the controls do. It’s meant more as an introduction to allow you to explore further. The unit is made up of three parts - a fuzz circuit, a delay circuit and a modulation source for the delay. The fuzz and delay can be used independently of each other.
 
@@ -28,3 +28,57 @@ If it doesn’t appear to be responding the way you think it should it could be 
 You may notice that the signal being sent into the delay circuit can be turned on and off by the triggering circuit - something else to play with. When used with the modulation section cycling at high speeds it can be used to create signal chopping effects.
 
 The input of the delay is normalised to the output of the fuzz. You can take an output from the fuzz and delay at the same time and for this reason there are separate level controls for the dry and wet signals in the delay.
+
+### Connections
+
+* **fuzz in** - Instrument level input to the fuzz circuit. If nothing is plugged in this input is normalised to the fuzz out.
+* **fuzz out** - Output from the fuzz circuit.
+* **delay in** - Instrument level input to the delay circuit. If nothing is plugged in this input is normalised to the fuzz out.
+* **delay out** - Output from the delay circuit.
+* **ext in** - External signal input to trigger the envelope circuit. A trim control is provided to adjust the level of this signal. If nothing is plugged in, this input is normalised to the delay in.
+* **pwr in** - 12 Volts DC input. This input is diode protected against reverse polarity.
+
+**Please Note - This unit is capable of producing frequencies which could be damaging to speakers. Please take precautions such as turning down mixer levels before plugging this unit into your amplification system.**
+
+### Controls - Fuzz
+
+1. **bypass** - Will bypass the fuzz when something is plugged in or it will stop the fuzz self oscillating when nothing is plugged in.
+2. **overdrive** - Switches an overdrive circuit into the gain stage.
+3. **bottom** - Switches a boost to the bottom end into the circuit. This may not always be noticeable as it depends on the harmonic content of the circuit. 
+Both of these switches will effect the frequency the Fuzz self oscillates at.
+4. **drive** - Adjusts the gain of the circuit being fed to the clipping (fuzz) stage.
+5. **level** - Adjusts the level coming out of the Fuzz.
+
+### Controls - Delay
+
+7. **bypass switch** 
+    * Up - Signal is sent to the delay dependant on the mode selected and dry signal is taken after the switch that feeds the delay circuit.
+    * Middle (on) - Signal is sent to the delay dependent on the mode selected and dry signal is taken before the switch that feeds the delay circuit.
+    * Down (bypass) - No signal is sent to the delay. Signals will still come from the delay circuit until they fade away.
+8. **mode switch**
+    * Up (on) - Signal sent to the delay is constant. 
+    * Middle (fall) - Signal is fed to the delay in the Fall cycle of the Envelope/LFO. 
+    * Down (man) - Signal is sent to the delay when the pushbutton is pressed or when the external input is high enough to trigger the envelope depending on how the env source switch is set on the modulation section. This will still be the case if the modulation circuit is in cycle mode. 
+9. **dry level** - Adjusts the amount of dry signal sent to the output.
+10. **wet level** - Adjusts the amount of wet signal sent to the output.
+11. **repeats** - Adjusts how much of the wet signal is sent back to the input of the delay stage.
+12. **tilt eq** - Turned counter clockwise the low frequency is boosted and the high frequency is cut. Turned clockwise the high frequency is boosted and the low frequency is cut. As this adjust the signal level it also effects the amount of signal fed back into the delay.
+13. **time** - Adjusts the initial delay time.
+14. **mod level** - Controls the amount of modulation to the delay time. If the modulation circuit is not cycling this knob will still have an effect on the delay time.
+
+### Controls - Modulation
+
+15. **trim** - Adjusts the signal gain from the external input or delay input if nothing is plugged in. The circuit will work best with signals with varying dynamics such as percussive signals.
+16. **env source** - Envelope trigger source.
+    * Up (man/gate) - Envelope will be triggered by the pushbutton and will be held high for as long as the button is held after the rise phase of the cycle completes.
+    * Middle (man/trig) - Envelope will be triggered by the pushbutton but will fully cycle through rise and fall even if the pushbutton remains held.
+    * Down (ext/trig) - Envelope will be triggered when external signal is high enough. It can't retrigger during the rise phase but the envelope will retrigger during the fall phase.
+17. **env/cycle** - 
+    * Up - The modulation circuit operates as an envelope generator. 
+    * Down - The modulation circuit cycles as an lfo and is uneffected by the external input or push-button. 
+18. **range switch** - Selects the cycle speed range of the modulation circuit.
+19. **rise** - Adjust the rise speed of the modulation circuit. 
+20. **fall** - Adjust the fall speed of the modulation circuit. 
+21. **push-button** - Creates an on signal which can be sent to the switch on the delay input and also trigger the envelope.
+
+
