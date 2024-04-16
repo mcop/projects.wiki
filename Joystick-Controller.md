@@ -6,15 +6,15 @@ The joystick controller has two functions - firstly as a CV generator and second
 
 Two CV signals are produced for each axis of the joystick's movement with four bipolar LED’s showing the status of each output - Green for positive voltages and red for negative voltages.
 
-> On the horizontal X axis we have:
+On the horizontal X axis we have:
 
-> * +X with the signal increasing as you move the joystick from left to right.
-> * -X with the signal increasing as you move the joystick from right to left.
+* +X with the signal increasing as you move the joystick from left to right.
+* -X with the signal increasing as you move the joystick from right to left.
 
-> On the vertical Y axis we have:
+On the vertical Y axis we have:
 
-> * +Y with the signal increasing as we move the joystick from bottom to top.
-> * -Y with the signal increasing as we move the joystick from top to bottom.
+* +Y with the signal increasing as we move the joystick from bottom to top.
+* -Y with the signal increasing as we move the joystick from top to bottom.
 
 When the joystick is in the centre position all outputs will be at approximately half the output range for Unipolar signals and 0V for Bipolar signals.
 
