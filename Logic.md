@@ -1,0 +1,1 @@
+A 4HP utility module with two inputs that gives the full range of logical outputs. The inputs are based around comparators so any modular signal can be fed into them for interesting results.
