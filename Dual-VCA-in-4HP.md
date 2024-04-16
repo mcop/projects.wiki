@@ -1,0 +1,1 @@
+Two SSI2164 based linear VCA's based on Mike Irwin's classic design with added switchable normalisation to control the VCA's.
