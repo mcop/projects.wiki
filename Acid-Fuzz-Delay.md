@@ -1,0 +1,3 @@
+This never got a proper name and so the name it lives with is more a description. It was originally designed for a friend who had just got a x0xb0x - initially just as an adapted Distortion++, but I got a little carried away and added a voltage controlled delay based on the PT2399. As I played with the unit I discovered it was a lot of fun as an effect and a noise box in it's own right.
+
+I built a few, one for my friend and two for myself - one of which got modified further to really slow down the delay as the way the sound disintegrates as the chip is run very slow is sonically very pleasing.
