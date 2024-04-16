@@ -23,3 +23,5 @@ The output range for each axis can be switched between 5V and 10V (+/- 2.5V and 
 The VCA’s are set up as linear crossfaders. The output is the fade between two inputs on each axis. Additionally there’s a ‘Both’ output which is the sum of both axis.
 
 The VCA’s are DC coupled so will accept CV signals as well as audio.
+
+## Documentation
