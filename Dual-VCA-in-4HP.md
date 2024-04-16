@@ -1,1 +1,3 @@
 Two SSI2164 based linear VCA's based on Mike Irwin's classic design with added switchable normalisation to control the VCA's.
+
+Originally designed to be a 7dials module, it was put on hold as the Covid pandemic impacted the availability of the op-amps to be used in the project. As I decided to stop working with 7dials it never went any further but many live happily getting regular use in the systems of myself and other friends who built them.
