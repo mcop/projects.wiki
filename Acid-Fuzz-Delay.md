@@ -31,14 +31,14 @@ The input of the delay is normalised to the output of the fuzz. You can take an 
 
 ### Connections
 
-* **fuzz in** - Instrument level input to the fuzz circuit. If nothing is plugged in this input is normalised to the fuzz out.
+* **fuzz in** - Instrument level input to the fuzz circuit. If nothing is plugged in this input is normalised to the **fuzz out**.
 * **fuzz out** - Output from the fuzz circuit.
-* **delay in** - Instrument level input to the delay circuit. If nothing is plugged in this input is normalised to the fuzz out.
+* **delay in** - Instrument level input to the delay circuit. If nothing is plugged in this input is normalised to the **fuzz out**.
 * **delay out** - Output from the delay circuit.
-* **ext in** - External signal input to trigger the envelope circuit. A trim control is provided to adjust the level of this signal. If nothing is plugged in, this input is normalised to the delay in.
+* **ext in** - External signal input to trigger the envelope circuit. A trim control is provided to adjust the level of this signal. If nothing is plugged in, this input is normalised to the **delay in**.
 * **pwr in** - 12 Volts DC input. This input is diode protected against reverse polarity.
 
-**Please Note - This unit is capable of producing frequencies which could be damaging to speakers. Please take precautions such as turning down mixer levels before plugging this unit into your amplification system.**
+**Please Note** - This unit is capable of producing frequencies which could be damaging to speakers. Please take precautions such as turning down mixer levels before plugging this unit into your amplification system.
 
 ### Controls - Fuzz
 
@@ -52,17 +52,17 @@ Both of these switches will effect the frequency the Fuzz self oscillates at.
 ### Controls - Delay
 
 7. **bypass switch** 
-    * Up - Signal is sent to the delay dependant on the mode selected and dry signal is taken after the switch that feeds the delay circuit.
-    * Middle (on) - Signal is sent to the delay dependent on the mode selected and dry signal is taken before the switch that feeds the delay circuit.
-    * Down (bypass) - No signal is sent to the delay. Signals will still come from the delay circuit until they fade away.
+    * **Up** - Signal is sent to the delay dependant on the mode selected and dry signal is taken after the switch that feeds the delay circuit.
+    * **Middle (on)** - Signal is sent to the delay dependent on the mode selected and dry signal is taken before the switch that feeds the delay circuit.
+    * **Down (bypass)** - No signal is sent to the delay. Signals will still come from the delay circuit until they fade away.
 8. **mode switch**
-    * Up (on) - Signal sent to the delay is constant. 
-    * Middle (fall) - Signal is fed to the delay in the Fall cycle of the Envelope/LFO. 
-    * Down (man) - Signal is sent to the delay when the pushbutton is pressed or when the external input is high enough to trigger the envelope depending on how the env source switch is set on the modulation section. This will still be the case if the modulation circuit is in cycle mode. 
+    * **Up (on)** - Signal sent to the delay is constant. 
+    * **Middle (fall)** - Signal is fed to the delay in the Fall cycle of the Envelope/LFO. 
+    * **Down (man)** - Signal is sent to the delay when the pushbutton is pressed or when the external input is high enough to trigger the envelope depending on how the **env source** switch is set on the modulation section. This will still be the case if the modulation circuit is in cycle mode. 
 9. **dry level** - Adjusts the amount of dry signal sent to the output.
 10. **wet level** - Adjusts the amount of wet signal sent to the output.
 11. **repeats** - Adjusts how much of the wet signal is sent back to the input of the delay stage.
-12. **tilt eq** - Turned counter clockwise the low frequency is boosted and the high frequency is cut. Turned clockwise the high frequency is boosted and the low frequency is cut. As this adjust the signal level it also effects the amount of signal fed back into the delay.
+12. **tilt eq** - Turned counter clockwise the low frequency is boosted and the high frequency is cut. Turned clockwise the high frequency is boosted and the low frequency is cut. As this adjusts the signal level, it also effects the amount of signal fed back into the delay.
 13. **time** - Adjusts the initial delay time.
 14. **mod level** - Controls the amount of modulation to the delay time. If the modulation circuit is not cycling this knob will still have an effect on the delay time.
 
@@ -72,13 +72,13 @@ Both of these switches will effect the frequency the Fuzz self oscillates at.
 16. **env source** - Envelope trigger source.
     * Up (man/gate) - Envelope will be triggered by the pushbutton and will be held high for as long as the button is held after the rise phase of the cycle completes.
     * Middle (man/trig) - Envelope will be triggered by the pushbutton but will fully cycle through rise and fall even if the pushbutton remains held.
-    * Down (ext/trig) - Envelope will be triggered when external signal is high enough. It can't retrigger during the rise phase but the envelope will retrigger during the fall phase.
+    * Down (ext/trig) - Envelope will be triggered when the external signal is high enough. It can't retrigger during the rise phase but the envelope will retrigger during the fall phase.
 17. **env/cycle** - 
     * Up - The modulation circuit operates as an envelope generator. 
-    * Down - The modulation circuit cycles as an lfo and is uneffected by the external input or push-button. 
+    * Down - The modulation circuit cycles as an LFO and is unaffected by the external input or push-button. 
 18. **range switch** - Selects the cycle speed range of the modulation circuit.
 19. **rise** - Adjust the rise speed of the modulation circuit. 
 20. **fall** - Adjust the fall speed of the modulation circuit. 
-21. **push-button** - Creates an on signal which can be sent to the switch on the delay input and also trigger the envelope.
+21. **push-button** - Creates an 'On' signal which can be sent to the switch on the delay input and also triggers the envelope.
 
 
