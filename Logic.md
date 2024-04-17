@@ -15,4 +15,4 @@ A 4HP utility module with two inputs that gives the full range of logical output
 * **XOR** - Output will be high if either but not both inputs are high. If both inputs are high or low the output will be low.
 * **XNOR** - Output will be high if either but not both inputs are low. If both inputs are high or low the output will be high.
 
-**Documentation
+##Documentation
