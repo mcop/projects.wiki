@@ -30,11 +30,11 @@ I’m not sure how the Cycle input was intended to work but it did nothing unles
 
 This modification changes things so that applying a gate to the cycle input also triggers the circuit to start it cycling.
 
-![miasma04](https://github.com/mcop/projects/blob/main/assets/miasma-cycle01.jpg)
+![miasma04](https://github.com/mcop/projects/blob/main/assets/miasma-cycle02.jpg)
 
 The modification is very simple and involves fitting 2x 1N4148 diodes between the cycle inputs and the trigger switch legs for that channel. Only thing to watch out for is the switch legs being on the opposite side from the cycle inputs. Wire is soldered to one of the diode legs so the mod will reach!
 
-![miasma05](https://github.com/mcop/projects/blob/main/assets/miasma-cycle02.jpg)
+![miasma05](https://github.com/mcop/projects/blob/main/assets/miasma-cycle01.jpg)
 
 You may also notice the wire link in the bottom left corner. This is a modification highlighted in the [ModWiggler build thread](https://www.modwiggler.com/forum/viewtopic.php?t=178637&sid=ccfae9815cf1c24ff8eed8bc2b8e5640) as the 0v pin of one of the jacks isn’t connected to 0v.
 
