@@ -1,6 +1,8 @@
 
 These notes document the modifications I made to my build of the original PCB's for the Sin Phi Miasma Function Generator. The panel and boards were kindly given to me by a friend and apart from the changes noted here the module was built according to the documentation on the Sin Phi site. I believe the PCB's have been updated since so this information is provided here for reference.
 
+If I were to build this again, I'd build it without the AD633 as it's a function I never really use on this module. After building this I built a few of the CGS/Serge Slope Generators which is what this and the Rampage were based on and much prefer that circuit in use in my systems and would build more of these rather than another Miasma or Rampage.
+
 ## 4QX output modification
 I decided to go for the [AD633](https://www.analog.com/en/products/ad633.html) 4 quadrant multiplier build version and although it worked I noticed that the output was inverted and clipped slightly as the gain seemed to be to much on the op-amp following the AD633. This would mean envelopes would range from 0 volts down to about -10 volts. As this wasn’t much use to me I decided to modify the circuit so the output would be a positive signal.
 
