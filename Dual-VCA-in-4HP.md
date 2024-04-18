@@ -8,16 +8,16 @@ Originally designed to be a 7dials module, it was put on hold as the Covid pande
 
 **Controls** (from top to bottom).
 
-VCA A - CV A - Attenuverter
-VCA A - BIAS - 0-5V
-Switch to select CV from VCA B
-Left - CV B input
-Centre - Off
-Right - Output of VCA B
-VCA B CV level
+* VCA A - CV A - Attenuverter
+* VCA A - BIAS - 0-5V
+* Switch to select CV from VCA B
+    * Left - CV B input
+    * Centre - Off
+    * Right - Output of VCA B
+* VCA B CV level
 
 Jacks
-CV, In and Out connections for each VCA
+* CV, In and Out connections for each VCA
 
 PCB also has headers for two additional inputs per channel. These are summed with the normal input for each channel.
 
