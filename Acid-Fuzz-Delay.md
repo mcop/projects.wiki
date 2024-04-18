@@ -2,6 +2,7 @@ This never got a proper name and so the name it lives with is more a description
 
 I built a few, one for my friend and two for myself - one of which got modified further to really slow down the delay as the way the sound disintegrates as the chip is run very slow is sonically very pleasing.
 
+![unit picture](https://github.com/mcop/projects/blob/main/assets/fuzzdelay-768x601.jpg)
 
 ## Operation
 
@@ -40,6 +41,8 @@ The input of the delay is normalised to the output of the fuzz. You can take an 
 * **pwr in** - 12 Volts DC input. This input is diode protected against reverse polarity.
 
 **Please Note** - This unit is capable of producing frequencies which could be damaging to speakers. Please take precautions such as turning down mixer levels before plugging this unit into your amplification system.
+
+![controls image](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-Key1.jpg)
 
 ### Controls - Fuzz
 
