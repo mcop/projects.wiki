@@ -19,6 +19,16 @@ Originally designed to be a 7dials module, it was put on hold as the Covid pande
 Jacks
 * CV, In and Out connections for each VCA
 
-PCB also has headers for two additional inputs per channel. These are summed with the normal input for each channel.
+## Why the switch?
+
+The switch has been added to allow some normalised functionality without additional patching.
+
+* When the switch is set to 'CV B', a control voltage put into the CV input for channel B will be fed to both channels. This could be used so that 1 envelope could open both channels at the same time or as the CV
+* When the switch is set to ‘Out B’, the output of VCA B is routed to control VCA A. This could be used for instance to modulate an envelope with a Velocity CV or to fade in an LFO for Tremolo effects.
+
+In both instances a signal can be sent into the CV input for channel A simultaneously with the two signals being summed together.
+
+
+The PCB also has headers for two additional inputs per channel. These are summed with the normal input for each channel.
 
 ![another vca image](https://github.com/mcop/projects/blob/main/assets/vca2-2.jpg)
