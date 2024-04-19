@@ -10,7 +10,7 @@ Originally designed to be a 7dials module, it was put on hold as the Covid pande
 
 * VCA A - CV A - Attenuverter
 * VCA A - BIAS - 0-5V
-* Switch to select CV from VCA B
+* Switch to select CV from VCA B fed to VCA A
     * Left - CV B input
     * Centre - Off
     * Right - Output of VCA B
