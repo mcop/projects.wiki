@@ -8,5 +8,5 @@ The Inhibit input disables the signal when the input is High so with nothing plu
 
 ### Documentation
 * [BOM](https://docs.google.com/spreadsheets/d/1ped07SmRlcRPaFvgXNf7lKq229QeNulBjMOCVk_fWuk/edit?usp=sharing)
-* [iBom-Controls](https://www.mcop.co.uk/iBoms/Comparator V2.3-J.html)
-* [iBom-Circuit](https://www.mcop.co.uk/iBoms/Comparator V2.3-C.html)
+* [iBom-Controls](https://www.mcop.co.uk/iBoms/ComparatorV2.3-J.html)
+* [iBom-Circuit](https://www.mcop.co.uk/iBoms/ComparatorV2.3-C.html)
