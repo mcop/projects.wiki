@@ -5,3 +5,7 @@ While they were available I built two of the Psycox Syncussion SY-1M drum synths
 ![symod-2](https://github.com/mcop/projects/blob/main/assets/SyncMod.jpg)
 
 ![symod-3](https://github.com/mcop/projects/blob/main/assets/synmod-02-back.jpg)
+
+### Documentation
+
+[Google Sheets Build Document](https://docs.google.com/spreadsheets/d/1HIVLYpdM4Fe9nwzME8hdOjLewZMc0to2vzSOt-NaHfA/edit?usp=sharing)
