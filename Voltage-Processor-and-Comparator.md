@@ -1,4 +1,4 @@
-This was another module designed for 7dails which never saw the light of day.
+This was another module designed for 7dails which never saw the light of day, snazzily named VP+C.
 
 It's another 4HP utility with a Voltage Processor at the top and Comparator below. The Voltage Processor is pretty standard - an attenuvator and offset enabling you to flip envelopes or make Bipolar signals Unipolar (or do the opposite!).
 
