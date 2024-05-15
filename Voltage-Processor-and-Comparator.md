@@ -5,3 +5,8 @@ It's another 4HP utility with a Voltage Processor at the top and Comparator belo
 The Comparator was deliberately based on the LM311 comparator chip as it has an additional enable control which I've implemented here. This means the comparator can be used to extract a gate or generate PWM from a VCO but the output can also be disabled by another gate. This can be used for things like rhythmic pulsing of the output without using a VCA or to create a logical function using the input and the Inhibit input.
 
 The Inhibit input disables the signal when the input is High so with nothing plugged in the Comparator output is always enabled.
+
+### Documentation
+* [BOM](https://docs.google.com/spreadsheets/d/1ped07SmRlcRPaFvgXNf7lKq229QeNulBjMOCVk_fWuk/edit?usp=sharing)
+* [iBom-Controls](https://www.mcop.co.uk/iBoms/Comparator V2.3-J.html)
+* [iBom-Circuit](https://www.mcop.co.uk/iBoms/Comparator V2.3-C.html)
