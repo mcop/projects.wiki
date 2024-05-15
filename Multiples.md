@@ -6,5 +6,5 @@ The circuit is designed around precision op-amps with very low offsets. It will 
 
 ### Documentation
 
-* [Control PCB](https://github.com/mcop/mcop.github.io/blob/main/iBoms/VoltageProcessor-1U-v2a.html)
-* [Circuit PCB](https://github.com/mcop/mcop.github.io/blob/main/iBoms/VoltageProcessor-1U-v2b.html)
+* [Control PCB](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2a.html)
+* [Circuit PCB](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2b.html)
