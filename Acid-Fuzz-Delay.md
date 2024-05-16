@@ -85,6 +85,6 @@ Both of these switches will effect the frequency the Fuzz self oscillates at.
 20. **fall** - Adjust the fall speed of the modulation circuit. 
 21. **push-button** - Creates an 'On' signal which can be sent to the switch on the delay input and also triggers the envelope.
 
-### Video Links
-* [YouTube Playlist of using the unit to make funny noises!](https://youtube.com/playlist?list=PLdCFuYXkgoB77OxXY1-sdCkAjTfT6pfhD&si=Q7CAFRPr-6q28Cpc)
+### Media
+* [YouTube Playlist of using the unit to process things!](https://youtube.com/playlist?list=PLdCFuYXkgoB77OxXY1-sdCkAjTfT6pfhD&si=Q7CAFRPr-6q28Cpc)
 
