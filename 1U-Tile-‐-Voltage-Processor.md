@@ -1,4 +1,4 @@
-I needed more utilities for one of my cases so knocked up this Voltage processor in 1U Pulp Logic tile format.
+I needed more utilities for one of my cases so knocked up this Voltage processor in **1U Pulp Logic** tile format.
 
 ![Little CV Processor image 1](https://github.com/mcop/projects/blob/main/assets/LCVP-01.jpg)
 
