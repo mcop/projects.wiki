@@ -5,8 +5,11 @@ I needed more utilities for one of my cases so knocked up this Voltage processor
 ## Operation
 
 Nothing to complicated! There are two identical channels, A&B. Both have an input, and attenuverter, offset and an output. The two channels are also summed to a third output with it's own attenuverter. The two inputs are normalised to 5 volts so the module can be used to generate a voltage with nothing plugged in.
+
 ![Little CV Processor image 3](https://github.com/mcop/projects/blob/main/assets/LCVP-03.jpg)
+
 ![Little CV Processor image 4](https://github.com/mcop/projects/blob/main/assets/LCVP-04.jpg)
+
 ### Documentation:
 
 **PLEASE NOTE** - Two of the headers are under the potentiometers. Make sure you fit them first!
