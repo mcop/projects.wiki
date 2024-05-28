@@ -25,6 +25,6 @@ This is my newer design, Essentially the same circuit but I realised I could get
 
 ### Documentation
 
-* [Jack PCB](https://www.mcop.co.uk/iBoms/Precision_Multiple_V7-J.html.html)
-* [Circuit PCB](https://www.mcop.co.uk/iBoms/Precision_Multiple_V7-C.html.html)
+* [Jack PCB](https://www.mcop.co.uk/iBoms/PrecisionMultipleV7-J.html.html)
+* [Circuit PCB](https://www.mcop.co.uk/iBoms/PrecisionMultipleV7-C.html.html)
 * [Google Sheets BOM](https://docs.google.com/spreadsheets/d/1909DVpPYaYbW65mnK-NT8sRFflwjN4wdK-M_kRbJIUw/edit?usp=sharing)
