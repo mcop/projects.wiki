@@ -28,3 +28,4 @@ This is my newer design, Essentially the same circuit but I realised I could get
 * [Jack PCB](https://www.mcop.co.uk/iBoms/PrecisionMultipleV7-J.html)
 * [Circuit PCB](https://www.mcop.co.uk/iBoms/PrecisionMultipleV7-C.html)
 * [Google Sheets BOM](https://docs.google.com/spreadsheets/d/1909DVpPYaYbW65mnK-NT8sRFflwjN4wdK-M_kRbJIUw/edit?usp=sharing)
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/PrecisionMultipleV7.pdf)
