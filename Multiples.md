@@ -21,7 +21,11 @@ This was my first design based around precision Op-Amps. At the time I settled o
 
 This is my newer design, Essentially the same circuit but I realised I could get twice as many channels in just 2HP more than the earlier version - and who doesn't like more for less.
 
-![multiples](https://github.com/mcop/projects/blob/main/assets/*)
+![4 multiples](https://github.com/mcop/projects/blob/main/assets/4xMult-01.jpg)
+
+There's a minor error on the jack PCB's - the silkscreen for most of the headers is on the wrong side! It should be assembled as shown in the next image.
+
+![4 multiples](https://github.com/mcop/projects/blob/main/assets/4xMult-02.jpg)
 
 ### Documentation
 
