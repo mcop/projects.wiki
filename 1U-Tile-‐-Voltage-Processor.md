@@ -16,6 +16,6 @@ Nothing to complicated! There are two identical channels, A&B. Both have an inpu
 
 Control click to open in a new tab.
 
-* [Control PCB](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2a.html)
-* [Circuit PCB](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2b.html)
+* [Control PCB iBOM](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2a.html)
+* [Circuit PCB iBOM](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2b.html)
 * [Google Sheets BOM](https://docs.google.com/spreadsheets/d/1vITP6t4XkuPrKQpgjQLVtkF0iu8toeqyD1LZXlxMcHk/edit?usp=sharing)
