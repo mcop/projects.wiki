@@ -32,3 +32,5 @@ In both instances a signal can be sent into the CV input for channel A simultane
 The PCB also has headers for two additional inputs per channel. These are summed with the normal input for each channel.
 
 ![another vca image](https://github.com/mcop/projects/blob/main/assets/vca2-2.jpg)
+
+[Google Sheets BOM](https://docs.google.com/spreadsheets/d/1uBFbuDs-kVvFDZtQCn2cW9xy_PaEtBwQ9WEZxYELvG8/edit?usp=sharing)
