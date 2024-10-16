@@ -33,5 +33,7 @@ The PCB also has headers for two additional inputs per channel. These are summed
 
 ![another vca image](https://github.com/mcop/projects/blob/main/assets/vca2-2.jpg)
 
+## Documentation
+
 * [Google Sheets BOM](https://docs.google.com/spreadsheets/d/1uBFbuDs-kVvFDZtQCn2cW9xy_PaEtBwQ9WEZxYELvG8/edit?usp=sharing)
 * [Schematic](https://github.com/mcop/projects/blob/main/assets/Slim-VCA-V2164-v2-2-Schematic.pdf)
