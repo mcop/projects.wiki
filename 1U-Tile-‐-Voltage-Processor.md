@@ -19,3 +19,4 @@ Control click to open in a new tab.
 * [Control PCB iBOM](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2a.html)
 * [Circuit PCB iBOM](https://www.mcop.co.uk/iBoms/VoltageProcessor-1U-v2b.html)
 * [Google Sheets BOM](https://docs.google.com/spreadsheets/d/1vITP6t4XkuPrKQpgjQLVtkF0iu8toeqyD1LZXlxMcHk/edit?usp=sharing)
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/VoltageProcessor-1U-v2-Schematic.pdf)
