@@ -1,5 +1,10 @@
 I've built a few MIDI utilities for use with my musical equipment. I'm grouping them on this page for simplicity.
 
+![pic1](https://github.com/mcop/projects/blob/main/assets/MIDI-Utility-01.jpg)
+![pic2](https://github.com/mcop/projects/blob/main/assets/MIDI-Utility-02.jpg)
+![pic3](https://github.com/mcop/projects/blob/main/assets/MIDI-Utility-03.jpg)
+![pic4](https://github.com/mcop/projects/blob/main/assets/MIDI-Utility-04.jpg)
+
 # MIDI Thru
 This PCB was for the classic MIDI thru design but designed so boards could be chained to give more outputs if desired.
 
