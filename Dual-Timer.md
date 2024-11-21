@@ -6,6 +6,8 @@ I'm just posting the schematic here along with a description of operation in cas
 
 ![Dual Timer Panel](https://github.com/mcop/projects/blob/main/assets/timequick.png)
 
+
+
 ### Schematic
 
 * [Schematic](https://github.com/mcop/projects/blob/main/assets/4HP_Timer_Modded.pdf)
