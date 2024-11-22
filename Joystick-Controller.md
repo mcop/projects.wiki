@@ -27,3 +27,9 @@ The VCA’s are set up as linear crossfaders. The output is the fade between two
 The VCA’s are DC coupled so will accept CV signals as well as audio.
 
 ## Documentation
+
+* [Schematic 1 - Control PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aControls.pdf)
+
+* [Schematic 2 - Voltage Processing PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aVolts.pdf)
+
+* [Schematic 3 - VCA's PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aVCAs.pdf)
