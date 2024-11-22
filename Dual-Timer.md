@@ -6,15 +6,15 @@ I'm just posting the schematic here along with a description of operation in cas
 
 ![Dual Timer Panel](https://github.com/mcop/projects/blob/main/assets/timequick.png)
 
-* A. Pushbutton for top channel.
-* B. Pulse length for top channel. Trigger pulse to @3sec.
-* C. This switch selects whether channel one responds to the leading edge of a signal applied to it or the entire length of the signal. When in the first position the output will be determined solely by the length control (B). When in the second position the output will be either the length of signal sent to it or the length defined by the length control (B) - whichever is longer. NOTE: the two channels will not oscillate if the switch is in the second position.
-* D. Input for top channel. This is logically OR’d with the pushbutton. As this (and the input to the lower section) is a comparator based, any signal that passes the circuit signal can be used as an input. So that could be an LFO, VCO, noise circuit or anything else you can think of.
-* E. Output for the top channel.
-* F. This switch controls whether the output of the lower channel is fed back to the input of the top channel. When activated and the output of the lower channel is high it inhibits the top channel. When switch (C) is to the left and the input of the top channel is held high (by either the pushbutton or a gate) the two channels will oscillate with the rate determined by the two length controls. 
-* G. Pulse length for bottom channel. Again, trigger pulse to @3sec.
-* H. Input for lower channel. With nothing inserted this is normalled to the output of the top channel.
-* I. Output of the lower channel.
+* **A.** Pushbutton for top channel.
+* **B.** Pulse length for top channel. Trigger pulse to @3sec.
+* **C.** This switch selects whether channel one responds to the leading edge of a signal applied to it or the entire length of the signal. When in the first position the output will be determined solely by the length control (B). When in the second position the output will be either the length of signal sent to it or the length defined by the length control (B) - whichever is longer. NOTE: the two channels will not oscillate if the switch is in the second position.
+* **D.** Input for top channel. This is logically OR’d with the pushbutton. As this (and the input to the lower section) is a comparator based, any signal that passes the circuit signal can be used as an input. So that could be an LFO, VCO, noise circuit or anything else you can think of.
+* **E.** Output for the top channel.
+* **F.** This switch controls whether the output of the lower channel is fed back to the input of the top channel. When activated and the output of the lower channel is high it inhibits the top channel. When switch (C) is to the left and the input of the top channel is held high (by either the pushbutton or a gate) the two channels will oscillate with the rate determined by the two length controls. _(need to add additional mod description)_
+* **G.** Pulse length for bottom channel. Again, trigger pulse to @3sec.
+* **H.** Input for lower channel. With nothing inserted this is normalised to the output of the top channel.
+* **I.** Output of the lower channel.
 
 ## Possible Uses
 
