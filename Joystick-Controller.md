@@ -1,6 +1,6 @@
 I've wanted a joystick controller for some time and finally got around to designing one. I'm rather pleased with the result and now have 3 across my cases and have a lot of fun using them for modulating and mixing signals as I play.
 
-![vca image](https://github.com/mcop/projects/blob/main/assets/Joystick-temp.png)
+![vca image](https://github.com/mcop/projects/blob/main/assets/Joystick-Wiki.png)
 
 ## Operation
 
