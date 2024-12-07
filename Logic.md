@@ -2,6 +2,8 @@ This was originally designed to be another 7dials module but never saw the light
 
 A 4HP utility module with two inputs that gives the full range of logical outputs. The inputs are based around comparators so any modular signal can be fed into them for interesting results.
 
+![Logic](https://github.com/mcop/projects/blob/main/assets/Logic.jpg)
+
 ## Operation
 
 **Inputs** - A & B, both inputs are identical, comparator based and able accept bipolar signals so can be used with any signal along with a gate or trigger.
