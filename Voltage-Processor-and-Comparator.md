@@ -14,6 +14,16 @@ Voltage Processor
 * Attenuvert - Scale and inverts the signal.
 * Offset - adds an offset to the signal.
 * Red & Green LED's - give some indication of what is happening to the signal.
+* Input & Output - do exactly what you'd expect!
+
+Comparator
+* Threshold - sets the threshold level where the comparator changes state.
+* Red & Green LED's - give some indication of the Threshold level.
+* Orange LED - indicates the output.
+* TH (Threshold Input) - summed with the Threshold level set by the knob.
+* INH (Inhibit) - a logical high signal here inhibits the output.
+* In - input for the signal to be compared against the threshold.
+* Gate - Gate output.
 
 ### Documentation
 * [BOM](https://docs.google.com/spreadsheets/d/1ped07SmRlcRPaFvgXNf7lKq229QeNulBjMOCVk_fWuk/edit?usp=sharing)
