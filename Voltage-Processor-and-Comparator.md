@@ -10,6 +10,11 @@ The Inhibit input disables the signal when the input is High so with nothing plu
 
 ## Operation
 
+Voltage Processor
+* Attenuvert - Scale and inverts the signal.
+* Offset - adds an offset to the signal.
+* Red & Green LED's - give some indication of what is happening to the signal.
+
 ### Documentation
 * [BOM](https://docs.google.com/spreadsheets/d/1ped07SmRlcRPaFvgXNf7lKq229QeNulBjMOCVk_fWuk/edit?usp=sharing)
 * [iBom-Controls](https://www.mcop.co.uk/iBoms/ComparatorV2.3-J.html)
