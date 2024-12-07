@@ -29,3 +29,4 @@ Comparator
 * [BOM](https://docs.google.com/spreadsheets/d/1ped07SmRlcRPaFvgXNf7lKq229QeNulBjMOCVk_fWuk/edit?usp=sharing)
 * [iBom-Controls](https://www.mcop.co.uk/iBoms/ComparatorV2.3-J.html)
 * [iBom-Circuit](https://www.mcop.co.uk/iBoms/ComparatorV2.3-C.html)
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/VP&C.pdf)
