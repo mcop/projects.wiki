@@ -21,4 +21,4 @@ A 4HP utility module with two inputs that gives the full range of logical output
 
 ### Documentation
 
-* [Schematic](https://github.com/mcop/projects/blob/main/assets/4HP-Logic.pdf)
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/4HP-Logic-2.pdf)
