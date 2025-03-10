@@ -19,4 +19,6 @@ A 4HP utility module with two inputs that gives the full range of logical output
 
 ![truth table](https://github.com/mcop/projects/blob/main/assets/Logic-Truth-Table.png)
 
-## Documentation
+### Documentation
+
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/4HP-Logic-2.pdf)
