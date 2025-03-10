@@ -88,3 +88,9 @@ Both of these switches will effect the frequency the Fuzz self oscillates at.
 ### Media
 * [YouTube Playlist of using the unit to process things!](https://youtube.com/playlist?list=PLdCFuYXkgoB77OxXY1-sdCkAjTfT6pfhD&si=Q7CAFRPr-6q28Cpc)
 
+### Documentation
+
+There are modifications to the circuit shown in the schematic detailed in the wiring document.
+
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-V0.2.pdf)
+* [Wiring Diagram](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-V0.2.pdf)
