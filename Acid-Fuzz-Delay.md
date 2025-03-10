@@ -93,4 +93,6 @@ Both of these switches will effect the frequency the Fuzz self oscillates at.
 There are modifications to the circuit shown in the schematic detailed in the wiring document.
 
 * [Schematic](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-V0.2.pdf)
-* [Wiring Diagram](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-V0.2.pdf)
+* [Wiring Diagram](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-Wiring-Diagram.pdf)
+* [PCB Top image](https://github.com/mcop/projects/blob/main/assets/AFD-PCB-Top.png)
+* [PCB Bottom image](https://github.com/mcop/projects/blob/main/assets/AFD-PCB-Bottom.png)
