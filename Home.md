@@ -12,4 +12,4 @@ As I sometimes give PCB's to friends there may be construction tips provided eve
 
 I use [JLCPCB](https://jlcpcb.com/) for all my PCB fabrication.
 
-Projects may not be used for commercial gain.
+Projects may not be used for commercial gain without my agreement.
