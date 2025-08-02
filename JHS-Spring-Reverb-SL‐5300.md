@@ -6,4 +6,6 @@ I'll be documanting my investigations here.
 
 To start with I decided to trace the circuit so I knew what I had to start with. I then used the schematic to recreate the PCB in Diptrace as a way of double checking my trace.
 
+![4xGate2Trig](https://github.com/mcop/projects/blob/main/assets/JHS-Reverb-PCB01.png)
+
 * [Schematic](https://github.com/mcop/projects/blob/main/assets/JHS_Spring_Reverb_SL-5300_schematic.pdf)
