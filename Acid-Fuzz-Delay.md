@@ -96,3 +96,9 @@ There are modifications to the circuit shown in the schematic detailed in the wi
 * [Wiring Diagram](https://github.com/mcop/projects/blob/main/assets/AcidFuzzDelay-Wiring-Diagram.pdf)
 * [PCB Top image](https://github.com/mcop/projects/blob/main/assets/AFD-PCB-Top.png)
 * [PCB Bottom image](https://github.com/mcop/projects/blob/main/assets/AFD-PCB-Bottom.png)
+
+### Further modifications
+
+On a later build I modified the circuitry that controls the delay time and modulation depth.
+
+* [Schematic](https://github.com/mcop/projects/blob/main/assets/AFD_DelayTimeMod.pdf)
