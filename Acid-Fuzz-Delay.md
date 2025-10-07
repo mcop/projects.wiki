@@ -99,6 +99,6 @@ There are modifications to the circuit shown in the schematic detailed in the wi
 
 ### Further modifications
 
-On a later build I modified the circuitry that controls the delay time and modulation depth.
+On a later build I modified the circuitry that controls the delay time and modulation depth. This is the version used in the videos in the YouTube playlist.
 
 * [Schematic](https://github.com/mcop/projects/blob/main/assets/AFD_DelayTimeMod.pdf)
