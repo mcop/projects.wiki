@@ -8,7 +8,7 @@ As I had all of the boards out, all of the sliders and pots got the full DeoxIT 
 
 I already knew the manual LFO trigger button on the bender board didn't work but this was an easy fix. I de-soldered the switch and took it apart and then used a repair kit for remote control conductive rubber keypads to re-coat the conductive pad in the switch and a fine abrasive to clean the metal contacts.
 
-##Tubbatec Juno-66
+## Tubbatec Juno-66
 
 ![unit picture](https://github.com/mcop/projects/blob/main/assets/J66-1_2250×1500.jpg)
 
