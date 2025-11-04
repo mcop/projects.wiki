@@ -2,6 +2,8 @@ I've recently given my Roland Juno 6 a full service and as part of it, fitted th
 
 ## 40yr Service
 
+(picture of Juno here!)
+
 My Juno was in pretty good shape despite being over 40 years old now. I decided to change all of the electrolytic capacitors on the power lines despite the majority still testing fine. My thinking being that this should give another 40 years! The quality of components originally used to build the synth appeared to be very good.
 
 The envelope/gate switch was broken when I got this in the early 90's and I replaced it with a bodged toggle switch at the time. I've had a replacement for over 10 years - so that finally got fitted!
