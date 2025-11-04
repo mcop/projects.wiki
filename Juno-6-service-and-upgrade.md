@@ -12,12 +12,12 @@ I already knew the manual LFO trigger button on the bender board didn't work but
 
 ## Tubbatec Juno-66
 
-![unit picture](https://github.com/mcop/projects/blob/main/assets/J66-1_2250×1500.jpg)
+![processor wide view](https://github.com/mcop/projects/blob/main/assets/J66-1_2250×1500.jpg)
 
 [Tubbatec Juno-66](https://tubbutec.de/juno-66/)
 
-![unit picture](https://github.com/mcop/projects/blob/main/assets/J66-2_1500×1500.jpg)
+![processor square view](https://github.com/mcop/projects/blob/main/assets/J66-2_1500×1500.jpg)
 
-![unit picture](https://github.com/mcop/projects/blob/main/assets/J66-3_1500×1500.jpg)
+![key transpose fix](https://github.com/mcop/projects/blob/main/assets/J66-3_1500×1500.jpg)
 
-![unit picture](https://github.com/mcop/projects/blob/main/assets/J66-4_1500×1500.jpg)
+![bender board wire](https://github.com/mcop/projects/blob/main/assets/J66-4_1500×1500.jpg)
