@@ -6,6 +6,10 @@ I've recently given my Roland Juno 6 a full service and as part of it, fitted th
 
 My Juno was in pretty good shape despite being over 40 years old now. I decided to change all of the electrolytic capacitors on the power lines despite the majority still testing fine. My thinking being that this should give another 40 years! The quality of components originally used to build the synth appeared to be very good.
 
+The main processor board was pretty delicate when it came to de-soldering and despite being very careful, quite a lot of solder mask came off as I removed some of the capacitors. Luckily the copper was fine so I tinned it but decided to lay most of the replacement capacitors on their side so I could keep an eye on the traces.
+
+Getting the old processor out was quite an ordeal and involved a heat gun, solder wick, solder sucker, a couple of lolly sticks and a lot of care as well as the soldering iron. It took about 30 mins and isn't something I want to do again in a hurry! It came out fine though and the chip still worked when I tried it back in the newly fitted socket.
+
 The envelope/gate switch was broken when I got this in the early 90's and I replaced it with a bodged toggle switch at the time. I've had a replacement for over 10 years - so that finally got fitted!
 
 As I had all of the boards out, all of the sliders and pots got the full DeoxIT F5 treatment. The spray to clean them followed by the 100% liquid lubricant with the needle dispenser and the fader grease to restore a bit of resistance to the feel of the faders.
