@@ -25,8 +25,10 @@ The Tubbatec upgrade for the Juno 6 and 60 replaces the original processor used 
 
 I did a lot of the wiring that connects to the new processor before I got the kit as I already had the Juno apart and as I wanted to store the old processor inside the synth I added a bit of stripboard to hold the chip and a header that connected to the wiring I'd already installed.
 
-I realised there was a spare pin (19) on one of the headers on the bender board so 
+For the pitch bend mod, I realised there was a spare pin (19) on one of the headers on the bender board so connected the loose end of the 30k resistor to pin 19 on the header and as I have crimps and tooling for that kind of connector, added a wire into the housing which I ran back through the existing loom. The filter mod and MIDI connectors were fitted as described in the installation manual except I used 7/0.2 wire and terminated it in a header which connected to the added stripboard.
 
 ![bender board wire](https://github.com/mcop/projects/blob/main/assets/J66-4_1500×1500.jpg)
+
+It was only when I went to test the new features that I realised the Key Transpose was only working intermittently and quite often double triggering when it did work. Using a continuity checker I sussed that the switch was a double 
 
 ![key transpose fix](https://github.com/mcop/projects/blob/main/assets/J66-3_1500×1500.jpg)
