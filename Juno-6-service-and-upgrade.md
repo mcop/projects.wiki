@@ -26,7 +26,7 @@ The Tubbatec upgrade for the Juno 6 and 60 replaces the original processor used 
 
 ![processor square view](https://github.com/mcop/projects/blob/main/assets/J66-2_1500×1500.jpg)
 
-Getting the old processor out was quite an ordeal and involved a heat gun, solder wick, solder sucker, a couple of lolly sticks and a lot of care as well as the soldering iron. It took about 30 mins and isn't something I want to do again in a hurry! It came out fine though and the chip still worked when I tried it back in the newly fitted socket.
+Getting the old processor out was quite an ordeal and involved a heat gun, solder wick, solder sucker, a couple of lolly sticks and a lot of care as well as the soldering iron. It took about 30 minutes and isn't something I want to do again in a hurry! It came out fine though and the chip still worked when I tried it back in the newly fitted socket.
 
 I did a lot of the wiring that connects to the new processor before I got the kit as I already had the Juno apart and as I wanted to store the old processor inside the synth I added a bit of stripboard to hold the chip and a header that connected to the wiring I'd already installed.
 
