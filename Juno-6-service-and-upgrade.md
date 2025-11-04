@@ -19,6 +19,7 @@ I already knew the manual LFO trigger button on the bender board didn't work but
 The Tubbatec upgrade for the Juno 6 and 60 replaces the original processor used in the Juno and adds MIDI and additional voicing and controls. Full details can be found via the links below. I also got the little controller they do which gives you controls for the additional features along with USB MIDI. See the second link for more details.
 
 [Tubbatec Juno-66](https://tubbutec.de/juno-66/)
+
 [Tubbatec Juno-66 Controller](https://tubbutec.de/juno-66-controller/)
 
 ![processor square view](https://github.com/mcop/projects/blob/main/assets/J66-2_1500×1500.jpg)
