@@ -37,3 +37,7 @@ For the pitch bend mod, I realised there was a spare pin (19) on one of the head
 It was only when I went to test the new features that I realised the Key Transpose was only working intermittently and quite often double triggering when it did work. Using a continuity checker I sussed that the switch was a double switch and the other side was working fine. So, with a refresh of all the solder joints and a few link wires installed on the back of the PCB, I had a fully working button again - which as the Key Transpose button becomes the function button for the upgrade, was a bit of a relief!
 
 ![key transpose fix](https://github.com/mcop/projects/blob/main/assets/J66-3_1500×1500.jpg)
+
+The Juno66 controller for the mods fits perfectly in the empty space next to the Chorus controls. I added sticky backed magnetic tape to mine to keep it securely in place although it does come with rubber feet.
+
+![Juno66 Controller](https://github.com/mcop/projects/blob/main/assets/juno66controller.jpg)
