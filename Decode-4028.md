@@ -1,0 +1,5 @@
+It's a simple little thing. Just a CD4028 with comparators on the inputs so you can feed anything into it.
+
+You could feed it three bit binary so it counts nicely round it's eight steps. Or, much more exciting - feed it random signals and let it spit out a jumble of timing signals.
+
+There's an inhibit input as well which you can use to mute all outputs should the need arise.
