@@ -28,8 +28,20 @@ The VCA’s are DC coupled so will accept CV signals as well as audio.
 
 ## Documentation
 
+Gerbers are for personal use only - you are welcome to get boards made for your own use but you may not sell them.
+
 * [Schematic 1 - Control PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aControls.pdf)
 
 * [Schematic 2 - Voltage Processing PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aVolts.pdf)
 
 * [Schematic 3 - VCA's PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aVCAs.pdf)
+
+* [Front Panel Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-Panel_gerber.zip)
+
+* [Control PCB Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aC_gerber.zip)
+
+* [Voltages PCB Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aV_gerber.zip)
+
+* [VCA's PCB Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-v005b_gerber.zip)
+
+PCB's have been verified by my own builds. It is assumed you know what you're doing with regards to ordering and building the boards. I accept no responsibility for anything that goes wrong with your builds. No files are available for assembly by PCB manufacturers - you will have to solder by hand.
