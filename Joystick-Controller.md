@@ -36,6 +36,8 @@ Gerbers are for personal use only - you are welcome to get boards made for your 
 
 * [Schematic 3 - VCA's PCB](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aVCAs.pdf)
 
+* [BOM](https://docs.google.com/spreadsheets/d/1QRXReoiJqo6z_cM6Prh1duELl15iQNs6uhnlgTyeMCo/edit?usp=sharing)
+
 * [Front Panel Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-Panel_gerber.zip)
 
 * [Control PCB Gerbers](https://github.com/mcop/projects/blob/main/assets/Joystick-v005aC_gerber.zip)
